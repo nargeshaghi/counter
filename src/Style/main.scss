@@ -1,0 +1,66 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.timer-container {
+  width: 360px;
+  text-align: center;
+  background-color: #f9f6ff;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.timer-title {
+  font-size: 1.8rem;
+  font-weight: 500;
+  margin-bottom: 180px;
+  line-height: 1.2;
+  color: #3d3c3e;
+  text-align: left;
+}
+
+.timer-circle {
+  width: 180px;
+  height: 180px;
+  background-color: #ffffff;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto 60px auto;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.timer-time {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #333;
+}
+
+.timer-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 140px;
+}
+
+.timer-buttons button {
+  background: none;
+  border: none;
+  font-size: 1.8rem;
+  cursor: pointer;
+  color: #3d3c3e;
+  transition: transform 0.2s, color 0.2s;
+}
+
+.timer-buttons button:hover {
+  transform: scale(1.2);
+  color: #7b5edc;
+}
